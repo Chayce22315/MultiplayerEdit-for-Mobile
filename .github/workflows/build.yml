@@ -1,6 +1,7 @@
 name: Build Mod
 
 on:
+  workflow_dispatch:
   push:
     branches: [ main ]
   pull_request:
@@ -68,5 +69,3 @@ jobs:
       with:
         name: MultiplayerEdit
         path: ${{ steps.build.outputs.build-output }}
-
-
